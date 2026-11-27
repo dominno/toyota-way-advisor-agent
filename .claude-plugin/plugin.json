@@ -1,0 +1,23 @@
+{
+  "name": "toyota-way",
+  "version": "0.2.0",
+  "description": "A general-purpose Toyota Way inspired advisor: portable skill, Claude Code subagent, and optional local case checks.",
+  "author": {
+    "name": "Dominik Szopa"
+  },
+  "homepage": "https://github.com/dominno/toyota-way-advisor-agent",
+  "repository": "https://github.com/dominno/toyota-way-advisor-agent",
+  "keywords": [
+    "toyota-way",
+    "advisor",
+    "continuous-improvement",
+    "skill",
+    "subagent"
+  ],
+  "skills": [
+    "./.claude/skills/toyota-way-advisor"
+  ],
+  "agents": [
+    "./.claude/agents/toyota-way-advisor.md"
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "case_id": "fictional-late-quotes",
+  "title": "Fictional example: late customer quotations",
+  "mode": "improve",
+  "problem": "In this invented scenario, quotations take a median of three working days.",
+  "goal": "Reach a median of one working day without increasing quotation corrections or overtime.",
+  "evidence": [
+    {
+      "id": "sample-baseline",
+      "source": "Synthetic training example only: twelve invented quotation records; not real observations.",
+      "date": "2026-11-26",
+      "kind": "measurement",
+      "summary": "In this synthetic sample of twelve quotation records, the median lead time is three working days. No real customer data were used."
+    }
+  ],
+  "claims": [
+    {
+      "id": "baseline",
+      "text": "The fictional sample has a median lead time of three working days.",
+      "status": "observed",
+      "evidence_ids": [
+        "sample-baseline"
+      ]
+    },
+    {
+      "id": "missing-information",
+      "text": "Incomplete intake information may contribute to delay.",
+      "status": "hypothesis",
+      "evidence_ids": []
+    }
+  ],
+  "decision": {
+    "recommendation": "Trial a short intake checklist for one week and record missing information at handoff.",
+    "alternatives": [
+      "Observe another week before changing the process.",
+      "Assign a single owner to follow up missing information."
+    ],
+    "rationale": "A small trial can test the missing-information hypothesis before selecting software.",
+    "limitations": "All data are invented. A before-and-after comparison alone cannot establish causality."
+  },
+  "experiment": {
+    "description": "For one week, use the intake checklist and compare similar quotations; track corrections and overtime as balancing measures.",
+    "owner": "Fictional sales coordinator",
+    "metric": "Median time from request to quotation",
+    "unit": "working days",
+    "direction": "decrease",
+    "baseline": 3,
+    "target": 1,
+    "review_date": "2026-12-03",
+    "stop_rule": "Stop the trial if quotation errors or overtime rise; investigate before continuing.",
+    "baseline_evidence_ids": [
+      "sample-baseline"
+    ]
+  },
+  "outcome": {
+    "status": "inconclusive",
+    "result": null,
+    "evidence_ids": [],
+    "summary": "No trial has been run. This is only a fictional example of a case record.",
+    "limitations": "No outcome evidence exists; no improvement can be claimed."
+  }
+}

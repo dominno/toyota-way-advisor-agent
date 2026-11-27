@@ -1,0 +1,14 @@
+{
+  "name": "toyota-way-advisor-agent",
+  "owner": {
+    "name": "Dominik Szopa"
+  },
+  "description": "Independent Toyota Way inspired advice for everyday, team, and business problems.",
+  "plugins": [
+    {
+      "name": "toyota-way",
+      "source": "./",
+      "description": "Install the Toyota Way Advisor skill and its dedicated Claude Code subagent together."
+    }
+  ]
+}

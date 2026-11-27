@@ -1,0 +1,4 @@
+interface:
+  display_name: "Toyota Way Advisor"
+  short_description: "Evidence-based advice for decisions and everyday processes"
+  default_prompt: "Use $toyota-way-advisor to understand my problem, examine evidence, and propose a small measurable experiment."

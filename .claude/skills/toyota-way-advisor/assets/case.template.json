@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "case_id": "replace-with-case-id",
+  "title": "",
+  "mode": "diagnose",
+  "problem": "",
+  "goal": "",
+  "evidence": [],
+  "claims": [],
+  "decision": {
+    "recommendation": "",
+    "alternatives": [],
+    "rationale": "",
+    "limitations": ""
+  },
+  "experiment": {
+    "description": "",
+    "owner": "",
+    "metric": "",
+    "unit": "",
+    "direction": "decrease",
+    "baseline": null,
+    "target": null,
+    "review_date": "",
+    "stop_rule": "",
+    "baseline_evidence_ids": []
+  },
+  "outcome": {
+    "status": "inconclusive",
+    "result": null,
+    "evidence_ids": [],
+    "summary": "",
+    "limitations": ""
+  }
+}

@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="950" viewBox="0 0 1200 950" role="img" aria-labelledby="title desc">
+  <title id="title">What the package does and what the host provides</title>
+  <desc id="desc">Instructions guide the consultation. An optional local validator checks the JSON case structure and returns a gate result. The host provides the model, tools, and action permissions. JSONL history stores gate results and case digests; it is not full tracing or an authenticated audit.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#8b96ad"/></marker>
+    <style>
+      text {font-family: Inter, "DejaVu Sans", Arial, sans-serif; fill: #202b46;}
+      .kicker {font-size: 17px; font-weight: 700; letter-spacing: 2px; fill: #5262a8;}
+      .heading {font-size: 36px; font-weight: 700;}
+      .subtitle {font-size: 21px; fill: #526079;}
+      .card-title {font-size: 26px; font-weight: 700;}
+      .body {font-size: 20px; fill: #526079;}
+      .small {font-size: 17px; fill: #526079;}
+      .label {font-size: 17px; font-weight: 700; fill: #5262a8;}
+      .mono {font-family: "DejaVu Sans Mono", monospace; font-size: 17px; fill: #526079;}
+    </style>
+  </defs>
+  <rect width="1200" height="950" rx="28" fill="#f7f8fc"/>
+  <text x="54" y="51" class="kicker">TOYOTA WAY ADVISOR</text>
+  <text x="54" y="102" class="heading">Three layers, explicit boundaries</text>
+  <text x="54" y="140" class="subtitle">Start with a conversation. Add the validator and integrations when you need them.</text>
+
+  <rect x="48" y="194" width="340" height="336" rx="20" fill="white" stroke="#dfe3ef"/>
+  <rect x="72" y="218" width="132" height="28" rx="7" fill="#eef0fa"/>
+  <text x="86" y="238" class="label">INCLUDED</text>
+  <text x="73" y="285" class="card-title">Advisor instructions</text>
+  <text x="73" y="327" class="body"><tspan x="73">Problem and goal</tspan><tspan x="73" dy="32">Evidence and hypotheses</tspan><tspan x="73" dy="32">Options and a small trial</tspan><tspan x="73" dy="32">Outcome review</tspan></text>
+  <line x1="73" y1="452" x2="363" y2="452" stroke="#dfe3ef"/>
+  <text x="73" y="480" class="small"><tspan x="73">Instructions for the model.</tspan><tspan x="73" dy="25">Text alone cannot block actions.</tspan></text>
+
+  <rect x="430" y="194" width="340" height="336" rx="20" fill="#effaf7" stroke="#b6dcd3"/>
+  <rect x="454" y="218" width="235" height="28" rx="7" fill="#d7efe8"/>
+  <text x="468" y="238" class="label" style="fill:#0f766e">OPTIONAL PYTHON</text>
+  <text x="455" y="285" class="card-title">Local gates</text>
+  <text x="455" y="327" class="body"><tspan x="455">Required fields</tspan><tspan x="455" dy="32">Evidence references</tspan><tspan x="455" dy="32">Experiment plan and result</tspan><tspan x="455" dy="32">Exit code + list of violations</tspan></text>
+  <line x1="455" y1="452" x2="745" y2="452" stroke="#b6dcd3"/>
+  <text x="455" y="480" class="small"><tspan x="455">Check structure and consistency.</tspan><tspan x="455" dy="25">Truth needs assessment.</tspan></text>
+
+  <rect x="812" y="194" width="340" height="336" rx="20" fill="#fffaf0" stroke="#e7d8ae"/>
+  <rect x="836" y="218" width="225" height="28" rx="7" fill="#f4e8c9"/>
+  <text x="850" y="238" class="label" style="fill:#865c0b">YOUR ENVIRONMENT</text>
+  <text x="837" y="285" class="card-title">Model and tools</text>
+  <text x="837" y="327" class="body"><tspan x="837">Conversation and sources</tspan><tspan x="837" dy="32">Invoking the validator</tspan><tspan x="837" dy="32">Permissions and consent</tspan><tspan x="837" dy="32">Executing actions</tspan></text>
+  <line x1="837" y1="452" x2="1127" y2="452" stroke="#e7d8ae"/>
+  <text x="837" y="480" class="small"><tspan x="837">The integration checks the gate</tspan><tspan x="837" dy="25">before taking its own action.</tspan></text>
+
+  <g fill="none" stroke="#8b96ad" stroke-width="2.5" marker-end="url(#arrow)">
+    <path d="M 388 362 H 426"/>
+    <path d="M 770 362 H 808"/>
+    <path d="M 600 530 V 584"/>
+  </g>
+  <text x="600" y="570" class="small" text-anchor="middle"><tspan x="680">record</tspan></text>
+
+  <rect x="48" y="590" width="1104" height="222" rx="20" fill="white" stroke="#dfe3ef"/>
+  <text x="73" y="632" class="card-title">Validation history · local JSONL</text>
+  <text x="73" y="669" class="body">Gate result + case ID and digest + timestamp + previous event hash.</text>
+
+  <rect x="74" y="698" width="214" height="46" rx="10" fill="#eef0fa"/>
+  <text x="181" y="727" class="mono" text-anchor="middle">event 1</text>
+  <path d="M 288 721 H 334" fill="none" stroke="#8b96ad" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="341" y="698" width="214" height="46" rx="10" fill="#eef0fa"/>
+  <text x="448" y="727" class="mono" text-anchor="middle">event 2</text>
+  <path d="M 555 721 H 601" fill="none" stroke="#8b96ad" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="608" y="698" width="214" height="46" rx="10" fill="#eef0fa"/>
+  <text x="715" y="727" class="mono" text-anchor="middle">event 3</text>
+  <text x="852" y="728" class="label">verify-trace</text>
+  <text x="73" y="784" class="small">Chain verification can detect corruption; it does not establish authorship or truth.</text>
+
+  <rect x="48" y="844" width="1104" height="66" rx="15" fill="#e9edf6"/>
+  <text x="72" y="871" class="small"><tspan x="72">This version records gate results. Full tool tracing, signed audits, and persistent memory need separate extensions.</tspan><tspan x="72" dy="24">Case content stays in the JSON record. The history does not contain the model's hidden reasoning.</tspan></text>
+</svg>

@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="920" viewBox="0 0 1200 920" role="img" aria-labelledby="title desc">
+  <title id="title">How Toyota Way Advisor works</title>
+  <desc id="desc">The consultation cycle: define the problem and goal, observe reality, investigate possible causes, compare options, plan a small experiment, and review the result. The return arrow shows continued learning from observations.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#8b96ad"/></marker>
+    <marker id="teal-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#0f766e"/></marker>
+    <style>
+      text {font-family: Inter, "DejaVu Sans", Arial, sans-serif; fill: #202b46;}
+      .kicker {font-size: 17px; font-weight: 700; letter-spacing: 2px; fill: #5262a8;}
+      .heading {font-size: 36px; font-weight: 700;}
+      .subtitle {font-size: 21px; fill: #526079;}
+      .card-title {font-size: 25px; font-weight: 700;}
+      .body {font-size: 20px; fill: #526079;}
+      .label {font-size: 17px; font-weight: 700; fill: #5262a8;}
+      .num {font-size: 20px; font-weight: 700; fill: white; text-anchor: middle;}
+      .foot {font-size: 18px; fill: #526079;}
+    </style>
+  </defs>
+  <rect width="1200" height="920" rx="28" fill="#f7f8fc"/>
+  <text x="54" y="51" class="kicker">TOYOTA WAY ADVISOR</text>
+  <text x="54" y="102" class="heading">From a problem to an informed next step</text>
+  <text x="54" y="140" class="subtitle">Observe → hypothesize → experiment → review. Match the scope to the problem.</text>
+
+  <g fill="none" stroke="#8b96ad" stroke-width="2.5" marker-end="url(#arrow)">
+    <path d="M 388 312 H 426"/>
+    <path d="M 770 312 H 808"/>
+    <path d="M 980 430 V 482"/>
+    <path d="M 812 605 H 774"/>
+    <path d="M 430 605 H 392"/>
+  </g>
+
+  <rect x="48" y="194" width="340" height="236" rx="20" fill="white" stroke="#dfe3ef"/>
+  <circle cx="84" cy="233" r="19" fill="#5262a8"/>
+  <text x="84" y="240" class="num">1</text>
+  <text x="116" y="241" class="card-title">Define the goal</text>
+  <text x="74" y="287" class="body"><tspan x="74">What is happening?</tspan><tspan x="74" dy="29">What should change,</tspan><tspan x="74" dy="29">and for whom?</tspan></text>
+  <rect x="73" y="379" width="290" height="30" rx="7" fill="#eef0fa"/>
+  <text x="87" y="400" class="label">Problem + decision scope</text>
+
+  <rect x="430" y="194" width="340" height="236" rx="20" fill="white" stroke="#dfe3ef"/>
+  <circle cx="466" cy="233" r="19" fill="#5262a8"/>
+  <text x="466" y="240" class="num">2</text>
+  <text x="498" y="241" class="card-title">Observe reality</text>
+  <text x="456" y="287" class="body"><tspan x="456">Follow how work happens.</tspan><tspan x="456" dy="29">Check sources and measures.</tspan><tspan x="456" dy="29">Name missing information.</tspan></text>
+  <rect x="455" y="379" width="290" height="30" rx="7" fill="#eef0fa"/>
+  <text x="469" y="400" class="label">Evidence + explicit gaps</text>
+
+  <rect x="812" y="194" width="340" height="236" rx="20" fill="white" stroke="#dfe3ef"/>
+  <circle cx="848" cy="233" r="19" fill="#5262a8"/>
+  <text x="848" y="240" class="num">3</text>
+  <text x="880" y="241" class="card-title">Explore causes</text>
+  <text x="838" y="287" class="body"><tspan x="838">What could explain this?</tspan><tspan x="838" dy="29">What would disprove</tspan><tspan x="838" dy="29">our hypothesis?</tspan></text>
+  <rect x="837" y="379" width="290" height="30" rx="7" fill="#eef0fa"/>
+  <text x="851" y="400" class="label">Hypotheses to test</text>
+
+  <rect x="812" y="488" width="340" height="236" rx="20" fill="white" stroke="#dfe3ef"/>
+  <circle cx="848" cy="527" r="19" fill="#5262a8"/>
+  <text x="848" y="534" class="num">4</text>
+  <text x="880" y="535" class="card-title">Compare options</text>
+  <text x="838" y="581" class="body"><tspan x="838">Consider alternatives,</tspan><tspan x="838" dy="29">including no change.</tspan><tspan x="838" dy="29">Name costs and constraints.</tspan></text>
+  <rect x="837" y="673" width="290" height="30" rx="7" fill="#eef0fa"/>
+  <text x="851" y="694" class="label">Choice + rationale</text>
+
+  <rect x="430" y="488" width="340" height="236" rx="20" fill="#fffaf0" stroke="#e7d8ae"/>
+  <circle cx="466" cy="527" r="19" fill="#ad780d"/>
+  <text x="466" y="534" class="num">5</text>
+  <text x="498" y="535" class="card-title">Plan a small trial</text>
+  <text x="456" y="581" class="body"><tspan x="456">Small scope and an owner.</tspan><tspan x="456" dy="29">A metric and a baseline.</tspan><tspan x="456" dy="29">When to review or stop?</tspan></text>
+  <rect x="455" y="673" width="290" height="30" rx="7" fill="#f4e8c9"/>
+  <text x="469" y="694" class="label" style="fill:#865c0b">Target + stop rule</text>
+
+  <rect x="48" y="488" width="340" height="236" rx="20" fill="#effaf7" stroke="#b6dcd3"/>
+  <circle cx="84" cy="527" r="19" fill="#0f766e"/>
+  <text x="84" y="534" class="num">6</text>
+  <text x="116" y="535" class="card-title">Review the result</text>
+  <text x="74" y="581" class="body"><tspan x="74">Compare result and target.</tspan><tspan x="74" dy="29">Check side effects</tspan><tspan x="74" dy="29">and uncertainty.</tspan></text>
+  <rect x="73" y="673" width="290" height="30" rx="7" fill="#d7efe8"/>
+  <text x="87" y="694" class="label" style="fill:#0f766e">Keep, revise, or stop</text>
+
+  <path d="M 218 724 V 766 H 600" fill="none" stroke="#0f766e" stroke-width="2.5" marker-end="url(#teal-arrow)"/>
+  <text x="620" y="773" class="body" style="fill:#0f766e">The next cycle starts with new observations.</text>
+  <rect x="48" y="816" width="1104" height="64" rx="15" fill="#e9edf6"/>
+  <text x="72" y="843" class="foot"><tspan x="72">The advisor structures the decision. The user chooses and acts in their own environment.</tspan><tspan x="72" dy="24">Missing data calls for an observation plan; an inconclusive result remains inconclusive.</tspan></text>
+</svg>

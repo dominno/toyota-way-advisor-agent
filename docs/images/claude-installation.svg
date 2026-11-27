@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1100" viewBox="0 0 1200 1100" role="img" aria-labelledby="title desc">
+  <title id="title">Install the skill and Claude Code subagent together</title>
+  <desc id="desc">The Toyota Way Claude plugin installs two components: shared skill instructions and a dedicated subagent. The main Claude session delegates the problem and context to the subagent, which reads the shared instructions and evidence, then returns advice. The main session handles case records, optional Python gates, and authorized actions. The npx and manual copy routes install only the skill.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#5262a8"/></marker>
+    <marker id="return" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#0f766e"/></marker>
+    <style>
+      text {font-family: Inter, "DejaVu Sans", Arial, sans-serif; fill: #202b46;}
+      .kicker {font-size: 17px; font-weight: 700; letter-spacing: 2px; fill: #5262a8;}
+      .heading {font-size: 36px; font-weight: 700;}
+      .subtitle {font-size: 21px; fill: #526079;}
+      .section {font-size: 18px; font-weight: 700; letter-spacing: 1px; fill: #5262a8;}
+      .card-title {font-size: 25px; font-weight: 700;}
+      .body {font-size: 20px; fill: #526079;}
+      .small {font-size: 17px; fill: #526079;}
+      .mono {font-family: "DejaVu Sans Mono", monospace; font-size: 15px; fill: #526079;}
+      .arrow-label {font-size: 16px; font-weight: 700; text-anchor: middle; fill: #5262a8;}
+    </style>
+  </defs>
+  <rect width="1200" height="1100" rx="28" fill="#f7f8fc"/>
+  <text x="54" y="51" class="kicker">TOYOTA WAY ADVISOR · CLAUDE CODE</text>
+  <text x="54" y="102" class="heading">One plugin. Two ways to consult.</text>
+  <text x="54" y="140" class="subtitle">Use the shared skill directly, or delegate a question to a dedicated subagent.</text>
+
+  <rect x="48" y="178" width="1104" height="284" rx="20" fill="#e9edf6"/>
+  <text x="73" y="214" class="section">INSTALL THE COMPLETE PLUGIN</text>
+  <text x="73" y="245" class="mono">toyota-way@toyota-way-advisor-agent</text>
+
+  <rect x="72" y="267" width="514" height="136" rx="15" fill="white" stroke="#dfe3ef"/>
+  <text x="94" y="304" class="card-title">Shared skill</text>
+  <text x="94" y="339" class="body">Procedure, references, templates, runtime</text>
+  <text x="94" y="376" class="mono">.claude/skills/toyota-way-advisor/</text>
+
+  <rect x="614" y="267" width="514" height="136" rx="15" fill="white" stroke="#dfe3ef"/>
+  <text x="636" y="304" class="card-title">Claude subagent</text>
+  <text x="636" y="339" class="body">Delegation, tools, and return instructions</text>
+  <text x="636" y="376" class="mono">.claude/agents/toyota-way-advisor.md</text>
+
+  <text x="74" y="436" class="small">The npx and manual copy routes install only the skill. The plugin installs both components.</text>
+
+  <text x="54" y="514" class="section">WHEN YOU DELEGATE A CONSULTATION</text>
+
+  <rect x="48" y="540" width="456" height="282" rx="20" fill="white" stroke="#dfe3ef"/>
+  <text x="74" y="582" class="card-title">Main Claude session</text>
+  <text x="74" y="627" class="body"><tspan x="74">Pass the problem, goal, constraints,</tspan><tspan x="74" dy="30">sources, and relevant date context.</tspan></text>
+  <line x1="74" y1="689" x2="478" y2="689" stroke="#dfe3ef"/>
+  <text x="74" y="724" class="body"><tspan x="74">Discuss the result with the user.</tspan><tspan x="74" dy="30">Handle records, gates, and actions</tspan><tspan x="74" dy="30">within the host's permissions.</tspan></text>
+
+  <rect x="696" y="540" width="456" height="282" rx="20" fill="#effaf7" stroke="#b6dcd3"/>
+  <text x="722" y="582" class="card-title">Toyota Way subagent</text>
+  <text x="722" y="627" class="body"><tspan x="722">Read the shared skill instructions.</tspan><tspan x="722" dy="30">Inspect evidence and uncertainty.</tspan></text>
+  <line x1="722" y1="689" x2="1126" y2="689" stroke="#b6dcd3"/>
+  <text x="722" y="724" class="body"><tspan x="722">Return a recommendation,</tspan><tspan x="722" dy="30">sources, limitations, and one</tspan><tspan x="722" dy="30">useful next step.</tspan></text>
+
+  <text x="600" y="608" class="arrow-label">Problem + context</text>
+  <path d="M 516 629 H 682" fill="none" stroke="#5262a8" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text x="600" y="721" class="arrow-label" style="fill:#0f766e">Findings + advice</text>
+  <path d="M 684 742 H 518" fill="none" stroke="#0f766e" stroke-width="2.5" marker-end="url(#return)"/>
+
+  <rect x="48" y="858" width="1104" height="148" rx="20" fill="#fffaf0" stroke="#e7d8ae"/>
+  <text x="74" y="899" class="card-title">Advice in a separate context</text>
+  <text x="74" y="938" class="body"><tspan x="74">The subagent defaults to Fable and uses reading and research tools.</tspan><tspan x="74" dy="31">It has no shell or file-write tool. Optional Python gates run in the parent workflow.</tspan></text>
+
+  <text x="54" y="1051" class="small">The skill is the shared procedure. The subagent is Claude's specialist that applies it and reports back.</text>
+</svg>
